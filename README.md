@@ -1,5 +1,8 @@
 # MailExceptionBundle
 
+> [!NOTE]
+> This project is archived: it is no longer maintained and stays here for reference.
+
 Email you when Symfony2 Exceptions occurs with some information.
 
 Name | Badge | Name | Badge
